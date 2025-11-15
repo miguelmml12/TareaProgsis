@@ -1,0 +1,3 @@
+angel123,abc123,Angel García
+juan99,clave456,Juan Perez
+laura01,password,Laura Torres

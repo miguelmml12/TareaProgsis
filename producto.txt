@@ -1,0 +1,5 @@
+P001,Manzanas,35,0.20,0.50
+P002,Cereal,20,1.00,1.50
+P003,Leche Entera,15,0.80,1.20
+P004,Arroz 1kg,40,0.90,1.30
+P005,Atún en lata,25,0.70,1.10
